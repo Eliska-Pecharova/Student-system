@@ -1,0 +1,158 @@
+:root {
+  --bc-color: #f9f9fc;
+  --bc-grades: #eee;
+  --bc-message: #fff4e6;
+  --bc-schedule: #dff0ff;
+  --font-color: #2c2c2c;
+  --font-header-color: #555;
+  --font-nav-bar-color: #fff;
+  --font-schedule: #a85c00;
+  --nav-bar-color: #1f2a48;
+  --sidebar-hover: #ffffff1a;
+  --sidebar-border-left: #ffffff66;
+  --tasks-color: #4da6ff;
+  --logout-hover: #e6f0ff;
+  --grades-border-bottom: #e0e0e0;
+  --grades-hover: #f0f8ff;
+}
+
+/* general */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--bc-color);
+  color: var(--font-color);
+}
+/*navigation*/
+.sidebar {
+  width: 220px;
+  background-color: var(--nav-bar-color);
+  color: var(--font-nav-bar-color);
+  padding: 2em 1em;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+}
+
+.sidebar h2 {
+  font-size: 1.2em;
+  margin-bottom: 1em;
+  color: var(--font-nav-bar-color);
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 1em;
+}
+
+.sidebar a {
+  color: var(--font-nav-bar-color);
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+  padding: 0.5em 0.8em;
+  border-radius: 6px;
+  transition: background 0.3s, border-left 0.3s;
+  border-left: 6px solid transparent;
+}
+
+.sidebar a:hover {
+  background-color: var(--sidebar-hover);
+  border-left: 6px solid var(--sidebar-border-left);
+}
+
+.sidebar a.active {
+  background-color: white;
+  color: var(--nav-bar-color);
+  border-left: 6px solid var(--tasks-color);
+}
+
+.sidebar ul {
+  position: relative;
+}
+
+.logout {
+  position: relative;
+  top: 60px;
+  background: white;
+  color: var(--nav-bar-color);
+  border: none;
+  padding: 0.6em 1em;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+  align-self: center;
+}
+
+.logout:hover {
+  background-color: var(--logout-hover);
+}
+
+.schedule-table {
+  width: auto;
+  margin-top: 2rem;
+  overflow-x: auto;
+}
+
+.schedule-table table {
+  width: auto;
+  min-width: auto;
+  border-collapse: collapse;
+  font-size: 1rem;
+  background-color: var(--font-nav-bar-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  table-layout: fixed;
+}
+
+.schedule-table th,
+.schedule-table td {
+  padding: 1rem;
+  text-align: center;
+  border: 1px solid var(--grades-border-bottom);
+  min-width: 80px;
+  word-wrap: break-word;
+}
+
+.schedule-table thead th {
+  background-color: var(--bc-schedule);
+  font-weight: 600;
+  color: #1f2a48;
+}
+
+.schedule-table tbody td.subject {
+  background-color: var(--bc-schedule);
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.schedule-table tbody td.break {
+  background-color: var(--bc-message);
+  font-style: italic;
+  color: var(--font-schedule);
+}
+
+.schedule-table tbody td.prestart {
+  background-color: var(--bc-grades);
+  color: var(--font-header-color);
+  font-style: italic;
+}

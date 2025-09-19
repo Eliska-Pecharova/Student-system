@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Rozvrh</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/schedule.css" />
+    <link rel="stylesheet" href="css/query.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <!--navigation-->
+    <div class="dashboard">
+      <nav class="sidebar">
+        <h2>Moje studium</h2>
+        <ul>
+          <li><a href="index.html">🏠 Domů</a></li>
+          <li><a href="tasks.html">📝 Moje úkoly</a></li>
+          <li><a href="subject.html">📚 Moje předměty</a></li>
+          <li><a href="grades.html">📊 Moje známky</a></li>
+          <li><a href="schedule.html" class="active">📅 Rozvrh</a></li>
+          <li><a href="message.html">💬 Komunikace</a></li>
+          <li><a href="submit.html">📤 Odevzdávání</a></li>
+        </ul>
+        <button class="logout">Odhlásit se</button>
+      </nav>
+      <!--main-->
+      <main class="schedule-content">
+        <header>
+          <h1>📅 Můj rozvrh</h1>
+          <p>
+            Rozvrh hodin od 7:00 do 20:00. Výuka začíná v 8:00, oběd je od 12:00
+            do 13:00.
+          </p>
+        </header>
+        <!--schedule table-->
+        <section class="schedule-table">
+          <table id="schedule">
+            <thead>
+              <tr>
+                <th>Den</th>
+                <th>7:00</th>
+                <th>8:00</th>
+                <th>9:00</th>
+                <th>10:00</th>
+                <th>11:00</th>
+                <th>12:00</th>
+                <th>13:00</th>
+                <th>14:00</th>
+                <th>15:00</th>
+                <th>16:00</th>
+                <th>17:00</th>
+                <th>18:00</th>
+                <th>19:00</th>
+                <th>20:00</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- dynamic contents -->
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+
+    <script src="dist/schedule.js" defer></script>
+  </body>
+</html>

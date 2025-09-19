@@ -1,0 +1,224 @@
+:root {
+  --bc-color: #f9f9fc;
+  --bc-grades: #eee;
+  --bc-notification: #0078d4;
+  --font-color: #2c2c2c;
+  --font-header-color: #555;
+  --font-nav-bar-color: #fff;
+  --nav-bar-color: #1f2a48;
+  --tasks-color: #4da6ff;
+  --sidebar-hover: #ffffff1a;
+  --sidebar-border-left: #ffffff66;
+  --tasks-color: #4da6ff;
+  --logout-hover: #e6f0ff;
+  --message-hover: #005fa3;
+}
+/* general */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--bc-color);
+  color: var(--font-color);
+  overflow-x: hidden;
+}
+
+/* Rozložení dashboardu */
+.dashboard {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: var(--nav-bar-color);
+  color: var(--font-nav-bar-color);
+  padding: 2em 1em;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+}
+
+.sidebar h2 {
+  font-size: 1.2em;
+  margin-bottom: 1em;
+  color: var(--font-nav-bar-color);
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 1em;
+}
+
+.sidebar a {
+  color: var(--font-nav-bar-color);
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+  padding: 0.5em 0.8em;
+  border-radius: 6px;
+  transition: background 0.3s, border-left 0.3s;
+  border-left: 6px solid transparent;
+}
+
+.sidebar a:hover {
+  background-color: var(--sidebar-hover);
+  border-left: 6px solid var(--sidebar-border-left);
+}
+
+.sidebar a.active {
+  background-color: var(--font-nav-bar-color);
+  color: var(--nav-bar-color);
+  border-left: 6px solid var(--tasks-color);
+}
+
+.sidebar ul {
+  position: relative;
+}
+
+.logout {
+  position: relative;
+  top: 60px;
+  background: var(--font-nav-bar-color);
+  color: var(--nav-bar-color);
+  border: none;
+  padding: 0.6em 1em;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+  align-self: center;
+}
+
+.logout:hover {
+  background-color: #e6f0ff;
+}
+
+/* main */
+.content {
+  flex: 1;
+  padding: 2em;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+/* header */
+header h1 {
+  margin-bottom: 0.5em;
+  color: var(--bc-notification);
+}
+
+header p {
+  margin-bottom: 2em;
+  font-size: 1em;
+  color: var(--font-header-color);
+}
+
+/* formulars */
+.task-form-section,
+.test-form-section {
+  background: var(--font-nav-bar-color);
+  padding: 1.5em;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.task-form-section h2,
+.test-form-section h2 {
+  margin-top: 0;
+  font-size: 1.2em;
+  color: var(--bc-notification);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+form input[type="text"],
+form input[type="date"] {
+  padding: 0.6em;
+  border: 1px solid var(--bc-grades);
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+form button {
+  background: var(--bc-notification);
+  color: var(--font-nav-bar-color);
+  border: none;
+  padding: 0.6em 1em;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+form button:hover {
+  background: var(--message-hover);
+}
+
+/* lists */
+.task-list-section,
+.test-list-section {
+  background: var(--font-nav-bar-color);
+  padding: 1.5em;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.task-list-section h2,
+.test-list-section h2 {
+  margin-top: 0;
+  font-size: 1.2em;
+  color: var(--bc-notification);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul li {
+  padding: 0.6em;
+  border-bottom: 1px solid var(--font-nav-bar-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul li:last-child {
+  border-bottom: none;
+}
+
+/* button */
+.actions button {
+  background: none;
+  border: none;
+  font-size: 1.2em;
+  cursor: pointer;
+  margin-left: 0.5em;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: var(--font-header-color);
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Moje známky</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/grades.css" />
+    <link rel="stylesheet" href="css/query.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- navigation -->
+      <nav class="sidebar">
+        <h2>Moje studium</h2>
+        <ul>
+          <li><a href="index.html">🏠 Domů</a></li>
+          <li><a href="tasks.html">📝 Moje úkoly</a></li>
+          <li><a href="subject.html">📚 Moje předměty</a></li>
+          <li><a href="grades.html" class="active">📊 Moje známky</a></li>
+          <li><a href="schedule.html">📅 Rozvrh</a></li>
+          <li><a href="message.html">💬 Komunikace</a></li>
+          <li><a href="submit.html">📤 Odevzdávání</a></li>
+        </ul>
+        <button class="logout">Odhlásit se</button>
+      </nav>
+
+      <!-- contests -->
+      <main class="grades-content">
+        <header>
+          <h1>📊 Moje známky</h1>
+          <p>
+            Zde je přehled tvých známek za jednotlivé předměty a tvůj celkový
+            průměr.
+          </p>
+        </header>
+        <!--grades-->
+        <section class="grades-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Předmět</th>
+                <th>Známky</th>
+                <th>Průměr</th>
+              </tr>
+            </thead>
+            <tbody id="grades-body">
+              <!-- dynamic contest -->
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+
+    <script src="dist/grades.js" defer></script>
+  </body>
+</html>

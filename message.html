@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Komunikace s učiteli</title>
+    <link rel="stylesheet" href="css/message.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/query.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- navigation -->
+      <nav class="sidebar">
+        <h2>Moje studium</h2>
+        <ul>
+          <li><a href="index.html">🏠 Domů</a></li>
+          <li><a href="tasks.html">✅ Moje úkoly</a></li>
+          <li><a href="subject.html">📚 Moje předměty</a></li>
+          <li><a href="grades.html">📝 Moje známky</a></li>
+          <li><a href="schedule.html">📅 Rozvrh</a></li>
+          <li><a href="message.html" class="active">💬 Komunikace</a></li>
+          <li><a href="submit.html">📤 Odevzdávání</a></li>
+        </ul>
+        <button class="logout">Odhlásit se</button>
+      </nav>
+
+      <!-- communication dashboard -->
+      <div class="communication-dashboard">
+        <header>
+          <h1>Komunikace s učiteli</h1>
+          <div class="notifications">
+            <span id="notification-count">0</span> odpovědí
+          </div>
+        </header>
+        <!--main-->
+        <div class="main">
+          <aside class="teacher-list">
+            <h2>Učitelé</h2>
+            <ul>
+              <li>Čeština <span class="badge">2</span></li>
+              <li>Matematika <span class="badge">0</span></li>
+              <li>Angličtina <span class="badge">1</span></li>
+            </ul>
+          </aside>
+          <!--message-panel-->
+          <section class="message-panel">
+            <div id="message-history" class="message-history">
+              <!-- Messages will be rendered here -->
+            </div>
+            <form id="message-form" class="message-form">
+              <textarea
+                id="message-text"
+                placeholder="Zpráva pro všechny učitele..."
+              ></textarea>
+              <button type="submit">Odeslat všem učitelům</button>
+            </form>
+          </section>
+        </div>
+
+        <!-- contact specific teacher -->
+        <section class="contact-teachers">
+          <h2>Kontaktovat učitele</h2>
+          <table class="teacher-table">
+            <thead>
+              <tr>
+                <th>Předmět</th>
+                <th>Učitel</th>
+                <th>Email</th>
+                <th>Akce</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Čeština</td>
+                <td>Mgr. Jana Nováková</td>
+                <td>jana.novakova@skola.cz</td>
+                <td>
+                  <button onclick="openMessageForm('jana.novakova@skola.cz')">
+                    Napsat zprávu
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Matematika</td>
+                <td>Mgr. Petr Dvořák</td>
+                <td>petr.dvorak@skola.cz</td>
+                <td>
+                  <button onclick="openMessageForm('petr.dvorak@skola.cz')">
+                    Napsat zprávu
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Angličtina</td>
+                <td>Mgr. Kateřina Svobodová</td>
+                <td>katerina.svobodova@skola.cz</td>
+                <td>
+                  <button
+                    onclick="openMessageForm('katerina.svobodova@skola.cz')"
+                  >
+                    Napsat zprávu
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Hudební výchova</td>
+                <td>Mgr. Tomáš Král</td>
+                <td>tomas.kral@skola.cz</td>
+                <td>
+                  <button onclick="openMessageForm('tomas.kral@skola.cz')">
+                    Napsat zprávu
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Dějepis</td>
+                <td>Mgr. Alena Skoupá</td>
+                <td>alena.skoupa@skola.cz</td>
+                <td>
+                  <button onclick="openMessageForm('alena.skoupa@skola.cz')">
+                    Napsat zprávu
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Fyzika</td>
+                <td>Ing. Tomáš Dějka</td>
+                <td>tomas.dejka@skola.cz</td>
+                <td>
+                  <button onclick="openMessageForm('tomas.dejka@skola.cz')">
+                    Napsat zprávu
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Chemie</td>
+                <td>Mgr. Pavla Kousavá</td>
+                <td>pavla.kousava@skola.cz</td>
+                <td>
+                  <button onclick="openMessageForm('pavla.kousava@skola.cz')">
+                    Napsat zprávu
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Zeměpis</td>
+                <td>Ing. Jana Seklová</td>
+                <td>jana.seklova@skola.cz</td>
+                <td>
+                  <button onclick="openMessageForm('jana.seklova@skola.cz')">
+                    Napsat zprávu
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Vlastivěda</td>
+                <td>Bc. Eliška Krupská</td>
+                <td>eliska.krupska@skola.cz</td>
+                <td>
+                  <button onclick="openMessageForm('eliska.krupska@skola.cz')">
+                    Napsat zprávu
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Přírodověda</td>
+                <td>Mgr. Václav Eliáš</td>
+                <td>vaclav.elias@skola.cz</td>
+                <td>
+                  <button onclick="openMessageForm('vaclav.elias@skola.cz')">
+                    Napsat zprávu
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- pop-up message form -->
+          <div id="teacher-message-form" class="popup hidden">
+            <h3>Odeslat zprávu učiteli</h3>
+            <p id="recipient-email"></p>
+            <textarea
+              id="teacher-message-text"
+              placeholder="Vaše zpráva..."
+            ></textarea>
+            <button onclick="sendTeacherMessage()">Odeslat</button>
+            <button onclick="closeMessageForm()">Zavřít</button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script src="dist/message.js" defer></script>
+  </body>
+</html>

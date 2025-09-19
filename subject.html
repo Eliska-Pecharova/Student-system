@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moje předměty</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/subject.css" />
+    <link rel="stylesheet" href="css/query.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- navigation -->
+      <nav class="sidebar">
+        <h2>Moje studium</h2>
+        <ul>
+          <li><a href="index.html">🏠 Domů</a></li>
+          <li><a href="tasks.html">📝 Moje úkoly</a></li>
+          <li><a href="subject.html">📚 Moje předměty</a></li>
+          <li><a href="grades.html">📊 Moje známky</a></li>
+          <li><a href="schedule.html">📅 Rozvrh</a></li>
+          <li><a href="message.html">💬 Komunikace</a></li>
+          <li><a href="submit.html">📤 Odevzdávání</a></li>
+        </ul>
+        <button class="logout">Odhlásit se</button>
+      </nav>
+
+      <!-- main -->
+      <main class="subject-content">
+        <header>
+          <h1>📚 Moje předměty</h1>
+          <p>
+            Zde vidíš přehled svých předmětů, počet hodin týdně a celkový rozsah
+            za školní rok.
+          </p>
+        </header>
+
+        <section class="subject-list">
+          <table>
+            <thead>
+              <tr>
+                <th>Předmět</th>
+                <th>Dny výuky</th>
+                <th>Hodin týdně</th>
+                <th>Celkem za rok</th>
+              </tr>
+            </thead>
+            <tbody id="subject-table">
+              <!-- dynamic contents -->
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+
+    <script src="dist/subject.js" defer></script>
+  </body>
+</html>

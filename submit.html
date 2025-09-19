@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Odevzdávání úkolů</title>
+    <link rel="stylesheet" href="css/submit.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/query.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- navigation -->
+      <nav class="sidebar">
+        <h2>Moje studium</h2>
+        <ul>
+          <li><a href="index.html">🏠 Domů</a></li>
+          <li><a href="tasks.html">✅ Moje úkoly</a></li>
+          <li><a href="subject.html">📚 Moje předměty</a></li>
+          <li><a href="grades.html">📝 Moje známky</a></li>
+          <li><a href="schedule.html">📅 Rozvrh</a></li>
+          <li><a href="message.html">💬 Komunikace</a></li>
+          <li><a href="submit.html" class="active">📤 Odevzdávání</a></li>
+        </ul>
+        <button class="logout">Odhlásit se</button>
+      </nav>
+
+      <!-- main -->
+      <main class="main-content">
+        <section class="important-task">
+          <h3>Důležitý úkol</h3>
+          <div class="task-card">
+            <h4>Esej: Úvod do dějepisu</h4>
+            <p>Termín: 08. října 2025, 15:00</p>
+            <form id="upload-form" class="upload-form">
+              <label for="file-input">📎 Přiložit soubor:</label>
+              <input
+                type="file"
+                id="file-input"
+                accept=".pdf,.doc,.docx,.jpg,.png"
+                required
+              />
+              <div id="upload-status" class="status-message"></div>
+
+              <label for="note">📝 Poznámka pro učitele:</label>
+              <textarea
+                id="note"
+                placeholder="Např. 'Přikládám finální verzi eseje'"
+              ></textarea>
+            </form>
+            <button onclick="submitTask()">Odevzdat nyní</button>
+          </div>
+        </section>
+
+        <section class="today-class">
+          <h3>Dnešní výuka</h3>
+          <div class="class-card">
+            <h4>Matematika</h4>
+            <p>Začátek: 08:00</p>
+            <span class="status ongoing">Probíhá</span>
+          </div>
+        </section>
+
+        <section class="overview">
+          <h3>Přehled</h3>
+          <div class="metrics">
+            <div class="metric">
+              <h4>Docházka</h4>
+              <p>92% (průměr)</p>
+            </div>
+            <div class="metric">
+              <h4>Výsledky testů</h4>
+              <p>87% (průměr)</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="progress">
+          <h3>Postup v předmětech</h3>
+          <ul>
+            <li>Matematika – 12 lekcí</li>
+            <li>Dějepis – 10 lekcí</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="dist/submit.js"></script>
+  </body>
+</html>

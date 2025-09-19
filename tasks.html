@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moje studium</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/tasks.css" />
+    <link rel="stylesheet" href="css/query.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- navigation -->
+      <nav class="sidebar">
+        <h2>Moje studium</h2>
+        <ul>
+          <li><a href="index.html">🏠 Domů</a></li>
+          <li><a href="tasks.html" class="active">✅ Moje úkoly</a></li>
+          <li><a href="subject.html">📚 Moje předměty</a></li>
+          <li><a href="grades.html">📝 Moje známky</a></li>
+          <li><a href="schedule.html">📅 Rozvrh</a></li>
+          <li><a href="message.html">💬 Komunikace</a></li>
+          <li><a href="submit.html">📤 Odevzdávání</a></li>
+        </ul>
+        <button class="logout">Odhlásit se</button>
+      </nav>
+
+      <!-- main content -->
+      <main class="content">
+        <header>
+          <h1>📝 Moje úkoly a testy</h1>
+          <p>Zde si můžeš přidávat vlastní úkoly, testy a sledovat termíny.</p>
+        </header>
+
+        <!-- tasks -->
+        <section class="task-form-section">
+          <h2>➕ Přidat úkol</h2>
+          <form id="task-form">
+            <input type="text" id="subject" placeholder="Předmět" required />
+            <input
+              type="text"
+              id="description"
+              placeholder="Popis úkolu"
+              required
+            />
+            <input type="date" id="deadline" required />
+            <button type="submit">➕ Přidat úkol</button>
+          </form>
+        </section>
+
+        <!-- list of tasks -->
+        <section class="task-list-section">
+          <h2>📋 Seznam úkolů</h2>
+          <ul id="task-list"></ul>
+        </section>
+
+        <!-- tests -->
+        <section class="test-form-section">
+          <h2>➕ Přidat test</h2>
+          <form id="test-form">
+            <input
+              type="text"
+              id="test-subject"
+              placeholder="Předmět"
+              required
+            />
+            <input
+              type="text"
+              id="test-description"
+              placeholder="Popis testu"
+              required
+            />
+            <input type="date" id="test-date" required />
+            <button type="submit">➕ Přidat test</button>
+          </form>
+        </section>
+
+        <!-- list of tests -->
+        <section class="test-list-section">
+          <h2>🧪 Seznam testů</h2>
+          <ul id="test-list"></ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="dist/tasks.js" defer></script>
+  </body>
+</html>

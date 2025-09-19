@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moje studium</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/query.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- Navigace -->
+      <nav class="sidebar">
+        <h2>Moje studium</h2>
+        <ul>
+          <li><a href="index.html" class="active">🏠 Domů</a></li>
+          <li><a href="tasks.html">📝 Moje úkoly</a></li>
+          <li><a href="subject.html">📚 Moje předměty</a></li>
+          <li><a href="grades.html">📊 Moje známky</a></li>
+          <li><a href="schedule.html">📅 Rozvrh</a></li>
+          <li><a href="message.html">💬 Komunikace</a></li>
+          <li><a href="submit.html">📤 Odevzdávání</a></li>
+        </ul>
+        <button class="logout">Odhlásit se</button>
+      </nav>
+
+      <!-- Hlavní obsah -->
+      <main class="content">
+        <header>
+          <h1>👋 Ahoj, Eliško!</h1>
+          <p>Dnes tě čeká: <strong>2 úkoly, 1 test</strong></p>
+        </header>
+
+        <section class="tasks">
+          <h2>✅ Úkoly</h2>
+          <ul>
+            <li>📘 Čeština – Esej do čtvrtka</li>
+            <li>📐 Matematika – Úkol do pátku</li>
+            <li>🗣️ Angličtina – Projekt do konce týdne</li>
+          </ul>
+        </section>
+
+        <section class="schedule">
+          <h2>📅 Rozvrh na zítra</h2>
+          <ul>
+            <li>8:00 – Matematika</li>
+            <li>10:00 – Dějepis</li>
+            <li>11:00 – Hudební výchova</li>
+          </ul>
+        </section>
+
+        <section class="tests">
+          <h2>⏳ Připravované testy</h2>
+          <ul>
+            <li>Fyzika – St, 24. září</li>
+            <li>Přírodověda – Čt, 2. října</li>
+            <li>Matematika – Každá St. opakování</li>
+            <li>Čeština – Čt, 23. října</li>
+            <li>Dějepis – Pá, 7. listopadu</li>
+          </ul>
+        </section>
+
+        <section class="grades">
+          <h2>📊 Přehled známek</h2>
+          <ul>
+            <li>Matematika – Průměr: <strong>2.60</strong></li>
+            <li>Dějepis – Průměr: <strong>3.00</strong></li>
+            <li>Čeština – Průměr: <strong>1.33</strong></li>
+            <li>Angličtina – Průměr: <strong>2.33</strong></li>
+            <li>Přírodověda – Průměr: <strong>2.50</strong></li>
+            <li>Vlastivěda – Průměr: <strong>2.00</strong></li>
+            <li>Zeměpis – Průměr: <strong>2.67</strong></li>
+            <li>Fyzika – Průměr: <strong>2.33</strong></li>
+            <li>Chemie – Průměr: <strong>2.67</strong></li>
+            <li>Hudební výchova – Průměr: <strong>1.33</strong></li>
+          </ul>
+          <div class="grade-chart">
+            <!-- Místo pro graf (např. pomocí canvas nebo SVG) -->
+          </div>
+        </section>
+
+        <section class="messages">
+          <h2>🔔 Zprávy a oznámení</h2>
+          <ul>
+            <li>📣 Nové oznámení od učitele</li>
+            <li>💬 Nezapomeň dokončit úkol z laboratoře!</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="dist/style.js" defer></script>
+  </body>
+</html>
